@@ -1,0 +1,4 @@
+Decentralization is important because it removes the reliance on a single government/authority/institute/country.
+It's also much more transparent than a centralized platform and much more secure.
+Smart contracts that we use becomes immutable after deployment.
+So, you cannot tamper with it.
